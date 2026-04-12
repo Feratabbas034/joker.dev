@@ -1,0 +1,12 @@
+{
+  "name": "joker.dev",
+  "version": "1.0.0",
+  "description": "An IDE for vibe coding with 150+ features.",
+  "main": "index.js",
+  "dependencies": {},
+  "devDependencies": {},
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
